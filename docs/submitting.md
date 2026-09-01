@@ -1,6 +1,8 @@
 Submitting a paper to JOSS
 ==========================
 
+> **Submissions are currently paused.** JOSE is not accepting new submissions while its board deliberates eligibility changes. Check the [JOSE homepage](https://jose.theoj.org/) for the latest status before beginning venue-specific preparation or attempting a submission.
+
 If you've already licensed your code and have good documentation then we expect that it should take less than an hour to prepare and submit your paper to JOSS.
 
 ## Typical paper submission flow
